@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This repository has been moved to a centralised location with other AIC Schemas for language model related outputs.
+>
+> Find the oncoradschema and oncopathschema schemas [here](https://github.com/londonaicentre/MESA-Build/tree/main/schemas).
+
+---------------
+
 ### Repo to share materials with KCL Pharos team
 
 For testing only
